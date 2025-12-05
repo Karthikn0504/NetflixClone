@@ -1,0 +1,302 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+*{
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box; 
+  font-family: "Roboto", sans-serif;
+}
+.herosec{
+  background-image: url("assests/bg\ img.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+.herolayer{
+  content: "";
+  background-color: #000000af;
+  width: 100%;
+  height: 100vh;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.herocontent{
+  color: #fff;
+  position: absolute;
+  text-align: center;
+  margin: 10px 10px;
+  padding: 10px 10px;
+  left: 30%;
+  top: 18%;
+  z-index: 2;
+  width: 40%;
+}
+.herocontent h1{
+  font-size: 50px;
+  padding: 10px 20px;
+  font-weight: 900;
+}
+.herocontent h4{
+  font-weight: 500;
+  padding: 10px 20px;
+  font-size: 18px;
+}
+.herocontent h6{
+  font-weight: 500;
+  padding: 10px 5px;
+  font-size: 16px;
+}
+.herocontent form{
+  padding: 10px;
+  display: flex;
+}
+.herocontent .em input{
+  margin: 0 0 0 0px;
+  padding: 10px 65px;
+}
+.herocontent .txt input{
+  margin: 0 0 0 5px;
+  padding: 10px 5px;
+}
+
+.movie-card {
+  height: 180px;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+.movie-number {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 40px;
+  font-weight: 900;
+  color: white;
+  text-shadow: 0 0 10px black;
+}
+.morerelease{
+  background-color: black;
+  padding: 20px 15px;
+}
+.col{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.box{
+  background-color: #1f1426;
+  margin: 10px;
+  color: #ffffff;
+  width: 25%;
+  border-radius: 20px;
+}
+.content h2{
+  color: #ffffff;
+  font-size: 36px;
+}
+.box h2{
+  font-size: 30px;
+  padding: 20px 10px;
+  font-weight: 500;
+}
+.box p{
+  font-size: 17px;
+  padding: 13px;
+  color: gray;
+}
+.box i{
+  font-size: 60px;
+  padding: 0 30px 10px 0px;
+  color: red;
+  display: flex;
+  justify-content: right;
+  align-items: center;
+}
+.accordion{
+  background-color: black;
+}
+.text h2{
+  color: #fff;
+  padding: 50px 100px;
+  font-size: 36px;
+}
+.list{
+  width: 75%;
+  margin-left: 100px;
+}
+.mini{
+  background-color: #000;
+}
+.mini p{
+  padding: 50px 0 20px 0;
+  text-align: center;
+  color: #fff;
+}
+.mini form{
+  display: flex;
+}
+.em input{
+  padding: 10px 150px;
+  margin: 0 290px;
+}
+.txt input{
+  padding: 10px 20px;
+  margin-left: -275px;
+  background-color: red;
+  border: inherit;
+}
+.lastsec{
+  background-color: #000;
+}
+.lastsec p{
+  color: rgb(161, 158, 158);
+  padding: 80px 120px;
+}
+.lastsec a{
+  color: rgb(161, 158, 158);
+}
+.result{
+  margin-top: -45px;
+  padding: 10px 0 10px 0;
+}
+.result ul li{
+  list-style-type: none;
+  padding: 0 0 5px 90px;
+}
+.result ul li a{
+  color: rgb(161, 158, 158);
+  padding: -10px 0 0 0;
+}
+.table{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.lang{
+  padding: 10px 100px;
+  margin-top: -25px;
+}
+.lang a{
+  padding: 10px;
+  color: blue;
+  text-decoration: none;
+  border: 1px solid #fff;
+  border-radius: 10px;
+  width: 10%;
+}
+.dropdown-menu a{
+  color: #000;
+  width: 100%;
+}
+.netflix h5{
+  color: rgb(161, 158, 158);
+  padding: 0px 0px 0 120px;
+  margin: 0;
+  font-size: 16px;
+}
+.netflix h6{
+  color: rgb(161, 158, 158);
+  padding: 60px 0 120px 120px;
+  margin: 0;
+  font-size: 14px;
+}
+.trend{
+  background-color: #000;
+  padding: 40px 0;
+}
+
+
+
+
+
+
+@media (min-width:320px) and (max-width:480px){
+  .herocontent{
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin: 20px 0px;
+    padding: 20px 0px;
+  }
+  .herocontent h1{
+    font-size: 34px;
+  }
+  .herocontent h4{
+    font-size: 18px;
+  }
+  .herocontent h6{
+    font-size: 14px;
+  }
+  .herocontent form{
+    display: block;
+  }
+  .herocontent .em input{
+    margin: 0px 0 10px 0px;
+    padding: 10px;
+  }
+  .herocontent .txt input {
+    margin: 5px 0 0px -40px;
+    padding: 10px;
+  }
+  .content h2{
+    font-size: 20px;
+  }
+  .col{
+    display: block;
+  }
+  .box{
+    width: 100%;
+  }
+  .text h2{
+    padding: 10px 10px;
+    font-size: 23px;
+    font-weight: 500;
+  }
+  .list{
+    width: 100%;
+    margin-left: 0;
+  }
+  .mini form{
+    display: block;
+    padding: 20px;
+  }
+  .em input {
+    padding: 10px 0 0 0px;
+    margin: 0px 0 0 40px;
+  }
+  .txt input {
+    padding: 10px 0px;
+    margin: 20px 0 0 40px;
+    width: 50%;
+  }
+  .lastsec p{
+    padding: 10px;
+  }
+  .table{
+    display: block;
+    margin-left: -100px;
+  }
+  .result{
+    margin-top: -10px;
+  }
+  .lang{
+    padding: 10px 10px;
+  }
+  .lang a{
+    width: 40%;
+  }
+  .dropdown-menu a{
+    width: 50%;
+  }
+  .netflix h5{
+    padding: 0 0 0 20px;
+  }
+  .netflix h6{
+    padding: 60px 0 120px 20px;
+  }
+}
